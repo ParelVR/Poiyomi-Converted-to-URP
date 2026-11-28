@@ -10,6 +10,9 @@ Built and tested in Unity 6000.4.11f1, URP with Forward+.
 - `PoiyomiURP_Addon_10.0.31.unitypackage`: the URP add-on (23 files).
   sha256 `701d9ed51b9137c4d9c0ccef43336ad3229cc61e51c0ccb3205c68b3b22f71e7`
 
+## Download
+Get both packages from the [Releases page](https://github.com/ParelVR/Poiyomi-Converted-to-URP/releases/latest), or with the green Code > Download ZIP button.
+
 ## Install
 1. Open a URP project.
 2. Import `Poi.Toon.10.0.31.unitypackage`.
