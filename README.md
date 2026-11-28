@@ -7,7 +7,7 @@ Built and tested in Unity 6000.4.11f1, URP with Forward+.
 ## Files
 - `Poi.Toon.10.0.31.unitypackage`: the original Poiyomi Toon 10.0.31 (GitHub release v10.0.31).
   sha256 `86d7f9075fde58320540410108c25dd83db497dbefdef3200d95331ce6be16c7`
-- `PoiyomiURP_Addon_10.0.31.unitypackage`: the URP add-on (23 files).
+- `PoiyomiURP_Addon_10.0.31.unitypackage`: the URP add-on (23 files, fixed 2026-11-28: the PoiURP menu now shows in a fresh project).
   sha256 `701d9ed51b9137c4d9c0ccef43336ad3229cc61e51c0ccb3205c68b3b22f71e7`
 
 ## Download
